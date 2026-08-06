@@ -1,0 +1,138 @@
+/* ===== 亮色主题（Telegram Desktop 风格） ===== */
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F5F5F5;
+  --bg-chat: #E8EBEE;
+  --bg-sidebar: #FFFFFF;
+  --bg-hover: #F2F3F5;
+  --bg-active: #419FD9;
+  --bg-active-subtle: rgba(77, 148, 255, 0.06);
+  --bg-input: #F0F2F5;
+  --bg-input-focus: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-menu: #FFFFFF;
+  --bg-overlay: rgba(0, 0, 0, 0.4);
+  --bg-bubble-self: #EEFFDE;
+  --bg-bubble-other: #FFFFFF;
+  --bg-badge: #4D94FF;
+  --bg-badge-danger: #E53935;
+  /* 弹窗按钮 */
+  --bg-btn-secondary: #F0F0F0;
+  --bg-btn-secondary-hover: #E4E4E4;
+  /* 弹窗卡片 */
+  --bg-dialog: #FFFFFF;
+  /* 回复引用背景 */
+  --bg-reply-quote: rgba(0, 0, 0, 0.05);
+  --bg-reply-quote-self: rgba(0, 0, 0, 0.06);
+
+  --text-primary: #1A1A1A;
+  --text-secondary: #707579;
+  --text-tertiary: #A0ACB6;
+  --text-inverse: #FFFFFF;
+  --text-link: #4D94FF;
+  --text-danger: #E53935;
+  --text-success: #4DCD5E;
+  --text-time-self: rgba(80, 130, 70, 0.55);
+
+  --border-color: #E0E0E0;
+  --border-light: #F0F0F0;
+
+  --accent: #4D94FF;
+  --accent-hover: #3D84EF;
+  --accent-active: #2E74DF;
+  --accent-green: #4DCD5E;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  --input-focus-ring: #4D94FF;
+
+  --scrollbar-thumb: #C4C4C4;
+  --scrollbar-track: transparent;
+
+  --voice-wave-unplayed: #C4E1F2;
+  --voice-wave-played: #4D94FF;
+
+  /* 面板系统 */
+  --panel-width: 380px;
+  --panel-shadow: -2px 0 8px rgba(0, 0, 0, 0.06);
+  --panel-bg: #FFFFFF;
+  --panel-header-height: 56px;
+  --panel-header-btn-size: 36px;
+  --panel-header-btn-radius: 8px;
+  --panel-header-title-size: 16px;
+  --panel-header-title-weight: 600;
+  --ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-in-quart: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+}
+
+/* ===== 暗色主题（Telegram Desktop 暗色风格） ===== */
+:root.dark,
+.dark {
+  --bg-primary: #212121;
+  --bg-secondary: #1C1C1C;
+  --bg-chat: #0E1621;
+  --bg-sidebar: #17212B;
+  --bg-hover: #2A2A2A;
+  --bg-active: #2B5278;
+  --bg-active-subtle: rgba(94, 170, 240, 0.08);
+  --bg-input: #2B2B2B;
+  --bg-input-focus: #333333;
+  --bg-card: #1F1F1F;
+  --bg-menu: #242424;
+  --bg-overlay: rgba(0, 0, 0, 0.6);
+  --bg-bubble-self: #2B5278;
+  --bg-bubble-other: #1A2733;
+  --bg-badge: #4D94FF;
+  --bg-badge-danger: #E53935;
+  /* 弹窗按钮 */
+  --bg-btn-secondary: #363636;
+  --bg-btn-secondary-hover: #404040;
+  /* 弹窗卡片 */
+  --bg-dialog: #242424;
+  /* 回复引用背景 */
+  --bg-reply-quote: rgba(255, 255, 255, 0.06);
+  --bg-reply-quote-self: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #E8E8E8;
+  --text-secondary: #B0B0B0;
+  --text-tertiary: #8A8A8A;
+  --text-inverse: #FFFFFF;
+  --text-link: #6EB4FF;
+  --text-danger: #EF5350;
+  --text-success: #66D575;
+  --text-time-self: rgba(140, 180, 220, 0.55);
+
+  --border-color: #2F2F2F;
+  --border-light: #252525;
+
+  --accent: #5EAAF0;
+  --accent-hover: #74B8F4;
+  --accent-active: #4D94E0;
+  --accent-green: #66D575;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  --input-focus-ring: #5EAAF0;
+
+  --scrollbar-thumb: #3D3D3D;
+  --scrollbar-track: transparent;
+
+  --voice-wave-unplayed: #3B4F63;
+  --voice-wave-played: #5EAAF0;
+
+  /* 面板系统（暗色） */
+  --panel-width: 380px;
+  --panel-shadow: -2px 0 8px rgba(0, 0, 0, 0.4);
+  --panel-bg: #1C1C1C;
+  --panel-header-height: 56px;
+  --panel-header-btn-size: 36px;
+  --panel-header-btn-radius: 8px;
+  --panel-header-title-size: 16px;
+  --panel-header-title-weight: 600;
+  --ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-in-quart: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+}

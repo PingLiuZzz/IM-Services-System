@@ -1,0 +1,141 @@
+############################
+# 项目业务文件（不入库）
+############################
+
+# 数据库脚本与本地数据库文件
+**/src/main/resources/db/
+sql/
+
+# 文档目录
+docs/
+
+# 规划/说明类文档
+/BUG_FIX_PLAN.md
+/HELP.md
+/CLAUDE.md
+
+############################
+# 敏感配置（本地密钥不入库）
+############################
+
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.truststore
+secrets/
+
+# 本地/私有环境配置（覆盖密钥、账号密码等敏感信息）
+application-local.yml
+application-local.yaml
+application-local.properties
+application-secret.yml
+application-secret.yaml
+application-secret.properties
+
+.env
+.env.*
+*.local
+
+############################
+# 日志
+############################
+
+logs/
+log/
+*.log
+
+############################
+# 前端依赖与构建产物
+############################
+
+node_modules/
+dist/
+dist-ssr/
+.pnp.*
+.pnp.js
+.vite/
+.eslintcache
+*.tsbuildinfo
+
+############################
+# AI / 工具本地工作区（含本地配置、日志、产物，不入库）
+############################
+
+.claude/
+.gstack/
+.playwright-mcp/
+.superpowers/
+
+############################
+# 构建产物（Maven / Java）
+############################
+
+# 编译产物与构建输出目录
+target/
+*.class
+
+# 打包文件（依赖统一由 Maven 管理，不入库）
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 保留 Maven Wrapper（按需入库）
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# BlueJ / J2ME / JVM 崩溃日志
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
+
+############################
+# IDE：IntelliJ IDEA
+############################
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+############################
+# IDE：Eclipse
+############################
+
+.metadata
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+.apt_generated/
+
+############################
+# IDE：NetBeans
+############################
+
+nbproject/
+nbactions.xml
+nb-configuration.xml
+nbactions-private.xml
+
+############################
+# IDE：VS Code
+############################
+
+.vscode/
+
+############################
+# 操作系统
+############################
+
+.DS_Store
+Thumbs.db
